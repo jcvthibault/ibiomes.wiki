@@ -1,5 +1,5 @@
 <h1>The iBIOMES project</h1>
-<h2>Creating a virtual data warehouse</h2>
+<h2>Creating a distributed data warehouse for MD and QM data</h2>
 <p>iBIOMES is a project lead by the <a href="http://www.chpc.utah.edu/~cheatham/">Cheatham lab</a> at the University of Utah. It aims to:</p> 
 <ul>
 <li>Improve the workflow at the researcher's lab through a searchable and distributed file repository that can be setup locally</li>
