@@ -7,8 +7,8 @@
 <h3>Installing 3rd party JARs</h3>
 <p>The following JAR files need to be installed to your local Maven repository:</p>
 <ul>
-<li>netcdfAll.jar (NetCDF)</li>
-<li>jfreechart.jar, jcommon.jar (JFreeChart)</li>
+<li>netcdfAll-4.3.jar (<a href="http://www.unidata.ucar.edu/software/netcdf-java/documentation.htm">NetCDF Java Library</a>)</li>
+<li>jfreechart.jar, jcommon.jar (<a href="http://www.jfree.org/jfreechart/">JFreeChart</a>)</li>
 </ul>
 <p>All 3rd party JAR files are located in the JAR subfolder. They can be installed in the Maven repository using the following commands executed at the root of the repo:</p>
 <code>mvn install:install-file -Dfile=JAR/jcommon.jar -DgroupId=org.jfree -DartifactId=common -Dversion= -Dpackaging=jar</code><br/>
