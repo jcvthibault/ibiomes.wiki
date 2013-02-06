@@ -10,8 +10,21 @@
 <li>netcdfAll.jar (NetCDF)</li>
 <li>jfreechart.jar, jcommon.jar (JFreeChart)</li>
 </ul>
-<code>mvn install:install-file -Dfile=<path-to-file> -DgroupId=<group-id> \
-    -DartifactId=<artifact-id> -Dversion=<version> -Dpackaging=<packaging></code>
-<h3>Building</h3>
-cd ./ibiomes/
-mvn clean package
+<p>All 3rd party JAR files are located in the JAR subfolder. They can be installed in the Maven repository using the following commands executed at the root of the repo:</p>
+<code>mvn install:install-file -Dfile=JAR/jcommon.jar -DgroupId=org.jfree -DartifactId=common -Dversion= -Dpackaging=jar</code><br/>
+<code>mvn install:install-file -Dfile=JAR/jfreechart.jar -DgroupId=org.jfree -DartifactId=chart -Dversion= -Dpackaging=jar</code><br/>
+<code>mvn install:install-file -Dfile=JAR/netcdfAll.jar -DgroupId=ucar -DartifactId=nc2 -Dversion= -Dpackaging=jar</code><br/>
+<h3>Building everything</h3>
+<code>cd ./ibiomes/</code><br/>
+<code>mvn clean package</code>
+<h3>Building a particular module</h3>
+<p>The code is broken down into multiple modules:</p>
+<ul>
+<li><strong>ibiomes-local:</strong> file/experiment parsers</li>
+<li><strong>ibiomes-core:</strong> interface with iRODS (data publication, search, etc). Requires the <strong><i>ibiomes-local</i></strong> module.</li>
+<li><strong>ibiomes-graphics:</strong> tools to manipulate images and generate plots.</li>
+<li><strong>ibiomes-web:</strong> iBIOMES web portal. Requires the <strong><i>ibiomes-core</i></strong> and <i>ibiomes-graphics</i> modules.</li>
+<li><strong>ibiomes-ws:</strong> REST interface for the metadata catalog. Requires the <strong><i>ibiomes-local</i></strong> module.</li>
+</ul>
+<p>To build a particular module, cd to the corresponding directory then type:</p>
+<code>mvn clean package</code>
