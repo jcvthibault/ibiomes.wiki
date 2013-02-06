@@ -4,6 +4,8 @@
 <li><a href="http://maven.apache.org/">Maven</a></li>
 </ul>
 <h2>Building with Maven</h2>
+<h3>Maven</h3>
+<p>iBIOMES uses <a href="http://maven.apache.org/">Maven</a> for dependency management. See the pom.xml files for references to dependencies.</p>
 <h3>Installing 3rd party JARs</h3>
 <p>The following JAR files need to be installed to your local Maven repository:</p>
 <ul>
