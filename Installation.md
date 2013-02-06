@@ -54,7 +54,7 @@ export PATH=$PATH:$IBIOMES_HOME/scripts
 </code>
 
 <p>You can also install the iBIOMES tools on a remote resource (e.g. home computer, XSEDE node) if you need to copy and register data from there.
-See the <a class="link" href="documentation.jps">documentation page</a> for usage of the iBIOMES command-line interface.</p>
+See the <a href="User manual">user manual</a> for usage of the iBIOMES command-line interface.</p>
 
 <h2>4. Deploy iBIOMES web portal</h2>
 <p>
