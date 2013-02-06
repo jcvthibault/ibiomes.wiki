@@ -26,5 +26,5 @@
 <li><strong>ibiomes-web:</strong> iBIOMES web portal. Requires the <strong><i>ibiomes-core</i></strong> and <strong><i>ibiomes-graphics</i></strong> modules.</li>
 <li><strong>ibiomes-ws:</strong> REST interface for the metadata catalog. Requires the <strong><i>ibiomes-local</i></strong> module.</li>
 </ul>
-<p>To build a particular module, cd to the corresponding directory then type:</p>
+<p>To build a particular module, <i>cd</i> to the corresponding directory then type:</p>
 <code>mvn clean package</code>
