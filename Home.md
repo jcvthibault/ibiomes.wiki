@@ -13,6 +13,6 @@ end-user and external systems.</p>
 <h2>Related links</h2>
 <ul>
 <li><a href="https://www.irods.org" target="_blank">iRODS home page</a></li>
-<li><a href="http://ibiomes.chpc.utah.edu/ibiomes-web/">iBIOMES web portal (Utah)</a></li>
-<li><a href="http://ibiomes.chpc.utah.edu/ibiomes-web/doc/index.html" target="_blank">Java API</a></li>
+<li><a href="http://ibiomes.chpc.utah.edu/ibiomes-web/" target="_blank">iBIOMES web portal (Utah)</a></li>
+<li><a href="http://ibiomes.chpc.utah.edu/ibiomes-web/apidocs/index.html" target="_blank">Java API</a></li>
 </ul>
