@@ -1,6 +1,7 @@
 This page describes the structure of the XML file that you can use to customize the way metadata is generated when parsing a file for publication in iBIOMES.
 
-<h3>Schema overview</h3>
+<h2>Schema</h2>
+<h3>Overview</h3>
 The XML defines a set of rules through the following schema:
 <pre>
 &lt;rules&gt;
@@ -19,8 +20,27 @@ $ matches any single character
 | OR operator
 </pre>
 For example *.(prmtop|topo|top) would match any file with the extension .prmtop, .topo, or .top.
+<h3>File rules</h3>
+File rules follow the general schema, but allow the specification of a file format and a class.
+<pre>
+&lt;rules&gt;
+   &lt;rule type=&quot;file&quot; match=&quot;PATTERN&quot; format=&quot;FILE_FORMAT&quot; class=&quot;[analysis|structure|topology|parameters]&quot;&gt;
+       &lt;metadata&gt;
+          &lt;avu attribute=&quot;ATTRIBUTE_CODE&quot;&gt;VALUE&lt;/avu&gt;
+       &lt;/metadata&gt;
+  &lt;/rule&gt;
+&lt;/rules&gt;
+</pre>
 
-<h3>Examples</h3>
+<ul>
+<li>analysis: Flag the file as analysis data. In the web portal these files will be presented as such in the experiment summary page.</li>
+<li>structure: Use this for a Jmol supported file that should be displayed in the experiment summary page in the web portal</li>
+<li>topology: Use this flag if the file should be used as the source of topology/structure-related metadata for the experiment.</li>
+<li>parameters: Use this flag if the file should be used as the source of method/parameter-related metadata for the experiment.</li>
+</ul>
+
+<h2>Examples</h2>
+<h3>Experiment-level rules</h3>
 <pre>
 &lt;rules&gt;
    &lt;rule type=&quot;experiment&quot;&gt;
@@ -28,6 +48,13 @@ For example *.(prmtop|topo|top) would match any file with the extension .prmtop,
           &lt;avu attribute=&quot;force_field&quot;&gt;SPC/E&lt;/avu&gt;
        &lt;/metadata&gt;
   &lt;/rule&gt;
+&lt;/rules&gt;
+</pre>
+
+<h3>File-level rules</h3>
+The first 2 rules are used to define the format of files based on their extension. The third rule assigns metadata to a CSV file that follows a certain naming convention.
+<pre>
+&lt;rules&gt;
   &lt;rule type=&quot;file&quot; match=&quot;*.(prmtop|topo|top|parm|parm7)&quot; format=&quot;AMBER parmtop&quot;&gt;
   	&lt;metadata&gt;&lt;/metadata&gt;
   &lt;/rule&gt;
