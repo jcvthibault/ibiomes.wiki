@@ -33,10 +33,10 @@ File rules follow the general schema, but allow the specification of a file form
 </pre>
 
 <ul>
-<li>analysis: Flag the file as analysis data. In the web portal these files will be presented as such in the experiment summary page.</li>
-<li>structure: Use this for a Jmol supported file that should be displayed in the experiment summary page in the web portal</li>
-<li>topology: Use this flag if the file should be used as the source of topology/structure-related metadata for the experiment.</li>
-<li>parameters: Use this flag if the file should be used as the source of method/parameter-related metadata for the experiment.</li>
+<li><strong>analysis:</strong> Flag the file as analysis data. In the web portal these files will be presented as such in the experiment summary page.</li>
+<li><strong>structure:</strong> Use this for a Jmol supported file that should be displayed in the experiment summary page in the web portal</li>
+<li><strong>topology:</strong> Use this flag if the file should be used as the source of topology/structure-related metadata for the experiment.</li>
+<li><strong>parameters:</strong> Use this flag if the file should be used as the source of method/parameter-related metadata for the experiment.</li>
 </ul>
 
 <h2>Examples</h2>
