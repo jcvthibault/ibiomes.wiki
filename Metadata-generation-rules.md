@@ -72,3 +72,10 @@ The first 2 rules are used to define the format of files based on their extensio
   &lt;/rule&gt;
 &lt;/rules&gt;
 </pre>
+<p>Define all images as analysis data to be presented in the experiment summary:</p>
+<pre>
+&lt;rule type=&quot;file&quot; match=&quot;*.(png|jpg|jpeg|gif|tif)&quot; class=&quot;analysis&quot;&gt;
+  &lt;metadata&gt;&lt;/metadata&gt;
+&lt;/rule&gt;
+</pre>
+
