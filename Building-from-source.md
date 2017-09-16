@@ -6,15 +6,6 @@
 <h2>Building with Maven</h2>
 <h3>Maven</h3>
 <p>iBIOMES uses <a href="http://maven.apache.org/">Maven</a> for dependency management. See the pom.xml files for references to dependencies.</p>
-<h3>Installing 3rd party JARs</h3>
-<p>The following JAR files need to be installed to your local Maven repository:</p>
-<ul>
-<li>jcommon-1.0.17.jar (<a href="http://www.jfree.org/jfreechart/">JFree Common Libraries</a>)</li>
-<li>jfreechart-1.0.14.jar (<a href="http://www.jfree.org/jfreechart/">JFreeChart</a>)</li>
-</ul>
-<p>All 3rd party JAR files are located in the JAR subfolder. They can be installed in the Maven repository using the following commands executed at the root of the repo:</p>
-<code>mvn install:install-file -Dfile=JAR/jcommon-1.0.17.jar -DgroupId=org.jfree -DartifactId=common -Dversion=1.0.17 -Dpackaging=jar</code><br/>
-<code>mvn install:install-file -Dfile=JAR/jfreechart-1.0.14.jar -DgroupId=org.jfree -DartifactId=chart -Dversion=1.0.14 -Dpackaging=jar</code>
 <h3>Building everything</h3>
 <code>cd ./ibiomes</code><br/>
 <code>mvn clean package</code>
